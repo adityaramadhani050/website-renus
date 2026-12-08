@@ -710,20 +710,22 @@ body .rn .rn-cta-btns a{justify-content:center}
 <button type="button" class="rn-btn-back" onclick="rnGo(2)">← Kembali</button>
 </div>
 <div class="rn-panel" id="p4" style="padding:0"><div id="rn-result-slot" aria-live="polite"></div></div>
-<div class="rn-footer">Estimasi bersifat indikatif (±15–20%). Angka aktual ditentukan setelah survei lokasi gratis oleh tim teknis kami.</div>
+<div class="rn-footer">Estimasi bersifat indikatif (±15–20%). Investasi sistem hybrid dan off-grid mengacu harga paket katalog Desember 2026 (termasuk pemasangan di Jabodetabek &amp; Surabaya). Angka aktual ditentukan setelah survei lokasi gratis oleh tim teknis kami.</div>
 <script>
 var rnS={tipe:'',sistem:'',tagihan:'',daya:'',luas:'',kota:'',nama:'',wa:'',email:'',jabatan:'',perusahaan:'',waktu:''};
 var TARIF_PLN=1700; // Rp per kWh
 var rnTAG={'500k':{kwh:Math.round(350000/TARIF_PLN),mid:350000},'1jt':{kwh:Math.round(750000/TARIF_PLN),mid:750000},'3jt':{kwh:Math.round(2000000/TARIF_PLN),mid:2000000},'10jt':{kwh:Math.round(6500000/TARIF_PLN),mid:6500000},'50jt':{kwh:Math.round(30000000/TARIF_PLN),mid:30000000}};
 var rnSF={'on-grid':1.0,'off-grid':1.35,'hybrid':1.2};
+var rnPKG={'hybrid':[[5,88e6],[6,93e6],[8,134e6],[10,164e6],[12,174e6],[15,215e6]],'off-grid':[[1,26e6],[2,39e6],[3,54e6],[5,71e6],[6,77e6],[10,135e6]]}; // [kW, harga] katalog Renus Desember 2026, termasuk pemasangan Jabodetabek & Surabaya
 function rnIdr(n){if(n>=1e9)return'Rp '+(n/1e9).toFixed(1)+' miliar';if(n>=1e6)return'Rp '+Math.round(n/1e6)+' jt';return'Rp '+new Intl.NumberFormat('id-ID').format(Math.round(n));}
 function rnNum(n){return new Intl.NumberFormat('id-ID').format(Math.round(n));}
 function rnEsc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function rnCalc(){
 var t=rnTAG[rnS.tagihan]||rnTAG['3jt'],sf=rnSF[rnS.sistem]||1.0;
 var kwp=Math.ceil(((t.kwh/30)/4*sf)*4)/4,panels=Math.ceil(kwp*1000/500),pBulan=Math.round(kwp*4*30);
-var prc=rnS.tipe==='industrial'?19000000:rnS.tipe==='komersial'?17000000:15000000;
-var inv=kwp*prc*(rnS.sistem==='hybrid'?1:rnS.sistem==='off-grid'?1.3:0.7),hem=pBulan*TARIF_PLN;
+var prc=rnS.tipe==='industrial'?19000000:rnS.tipe==='komersial'?17000000:14500000;
+var pk=(rnPKG[rnS.sistem]||[]).filter(function(p){return p[0]>=kwp;})[0];
+var inv=pk?pk[1]:kwp*prc*(rnS.sistem==='hybrid'?1:rnS.sistem==='off-grid'?0.95:0.7),hem=pBulan*TARIF_PLN;
 return{kwp:kwp<1?kwp.toFixed(2):Math.round(kwp*4)/4,panels:panels,prodBulan:pBulan,hemBulan:hem,invest:inv,payback:(inv/(hem*12)).toFixed(1),hem25:hem*12*25,co2:Math.round(kwp*1200)};
 }
 function rnPick(g,el,val){
