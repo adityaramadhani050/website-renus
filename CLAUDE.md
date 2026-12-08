@@ -56,13 +56,16 @@ Plugin Elementor/addon yang akan dinonaktifkan setelah migrasi: Elementor, Eleme
 9. Atur `lang` situs ke Bahasa Indonesia (saat ini en_US).
 10. Gambar: alt text deskriptif, nama file deskriptif, prioritaskan foto proyek asli (bukan gambar AI).
 
-## Harga paket (katalog Agustus 2026, harga material, belum termasuk pemasangan)
-- Hybrid 1 phase: 5 kW Rp 84 jt · 6 kW Rp 98 jt · 8 kW Rp 131 jt
-- Hybrid 3 phase: 10 kW Rp 159 jt · 12 kW Rp 174 jt · 20 kW Rp 287 jt
-- Off-grid VRLA: 1 kW Rp 23 jt · 2 kW Rp 36 jt · 3 kW Rp 49 jt · 5 kW Rp 65 jt
-- Off-grid lithium: 5 kW Rp 77 jt · 10 kW Rp 138 jt
-- **Jangan tampilkan**: paket off-grid 5 kW + 16 kWh (Rp 92 jt) dan kisaran biaya pemasangan.
-- Angka penghematan boleh ditampilkan dengan label estimasi.
+## Harga paket (katalog Desember 2026 — menggantikan katalog Agustus 2026)
+Harga paket PLTS **sudah termasuk jasa pemasangan** untuk area Jabodetabek & Surabaya (di luar area itu: biaya pemasangan setelah survei). Penghematan = angka katalog, tampilkan dengan label estimasi/bukan jaminan.
+- Hybrid 1 phase: 5 kW Rp 88 jt (hemat ≤ Rp 1.138.000/bln) · 6 kW Rp 93 jt (1.264.000) · 8 kW Rp 134 jt (1.770.000)
+- Hybrid 3 phase: 10 kW Rp 164 jt (2.275.000) · 12 kW Rp 174 jt (2.528.000) · 15 kW Rp 215 jt (3.034.000; panel 14.880 Wp, inverter 15 kW, lithium 15,36 kWh). **Paket 20 kW tidak ada lagi.**
+- Off-grid VRLA: 1 kW Rp 26 jt (253.000) · 2 kW Rp 39 jt (506.000) · 3 kW Rp 54 jt (632.000) · 5 kW Rp 71 jt (1.138.000) · 6 kW Rp 77 jt (1.230.000) · 10 kW Rp 135 jt (1.945.000)
+- Off-grid lithium: 5 kW Rp 79 jt (1.138.000) · 6 kW Rp 82 jt (1.264.000) · 10 kW Rp 139 jt (2.275.000)
+- Garansi/umur pakai: panel 15/25 th; baterai lithium 10/15 th; baterai VRLA 1/2 th; inverter hybrid 5/10 th; inverter off-grid 1/5 th.
+- Produk lain di katalog (harga material, belum pemasangan/aksesori): Generator portable 2 kW Rp 21 jt, 3 kW Rp 42 jt, 5 kW Rp 65 jt; Solar LED street light 80 W Rp 3,8 jt, 100 W Rp 4,5 jt, 120 W Rp 5,4 jt (belum tiang); pompa filter DC 300 W Rp 9,8 jt; surface pump 400 W Rp 9,8 jt, 1500 W Rp 19,8 jt; submersible 1800 W Rp 24,15 jt, 2200 W Rp 28,2 jt, 3000 W (head 135 m) Rp 34 jt, 3000 W (head 222 m) Rp 36 jt.
+- Renus Solar Care (perawatan, per kunjungan, ≤3 / 3–6 / 6–15 kWp): Basic Rp 585 rb / 765 rb / 1,26 jt; Standard Rp 1,125 jt / 1,485 jt / 2,34 jt; Premium Rp 1,71 jt / 2,16 jt / 3,42 jt; Care Plus Annual (per tahun) Rp 2,52 jt / 3,24 jt / 5,12 jt. Belum transport >30 km & suku cadang; >15 kWp perlu survei.
+- Sumber lengkap: katalog Renus edisi Desember 2026 (dikirim pengguna 8 Des 2026).
 
 ## Lainnya
 - Subdomain stairlift.renergynusantara.com ikut terindeks dengan konten default ("Hello world") — perlu dirapikan atau di-noindex.
